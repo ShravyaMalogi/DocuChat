@@ -76,8 +76,23 @@ html, body, .stApp, button, input, textarea {
 .fsub { font-size: .8rem; color: var(--muted); }
 
 /* ---- sidebar ---- */
-[data-testid="stSidebar"] { background: var(--card); border-right: 1px solid var(--line); }
-[data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { font-weight: 700; letter-spacing: -0.02em; }
+[data-testid="stSidebar"] {
+  background: var(--card);
+  border-right: 1px solid var(--line);
+  color: var(--ink) !important;
+}
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+  color: var(--ink) !important;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"],
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+[data-testid="stSidebar"] label {
+  color: var(--ink) !important;
+  opacity: 1 !important;
+}
 
 /* ---- buttons (pill) ---- */
 .stButton > button, .stDownloadButton > button {
@@ -136,7 +151,13 @@ html, body, .stApp, button, input, textarea {
 /* ---- chat ---- */
 [data-testid="stChatMessage"] {
   background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+  color: var(--ink);
   padding: 1rem 1.25rem; box-shadow: 0 4px 18px rgba(0,0,0,.035); margin-bottom: .8rem;
+}
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"],
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] * {
+  color: var(--ink) !important;
+  opacity: 1 !important;
 }
 [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
   background: var(--pink-soft); border-color: var(--pink);
@@ -155,5 +176,17 @@ html, body, .stApp, button, input, textarea {
 [data-testid="stChatInput"] button { background: var(--red); color: #fff; border-radius: 999px; }
 
 /* ---- misc ---- */
-[data-testid="stExpander"] { background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+[data-testid="stExpander"] {
+ background: #fff;
+ border: 1px solid var(--line);
+ border-radius: 16px;
+ color: var(--ink);
+}
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] [data-testid="stMarkdownContainer"],
+[data-testid="stExpander"] [data-testid="stCaptionContainer"],
+[data-testid="stExpander"] [data-testid="stCaptionContainer"] * {
+ color: var(--ink) !important;
+ opacity: 1 !important;
+}
 [data-testid="stAlert"] { border-radius: 14px; }
