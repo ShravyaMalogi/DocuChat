@@ -18,13 +18,18 @@ Built with Streamlit, Google Gemini, and ChromaDB.
 - Select, remove, or reset indexed documents.
 - Continue conversations with recent chat context.
 
-## 🖼️ Application Showcase
+## 🖼️ Visual Overview
 
 <div align="center">
   
-| PDF Upload | Chat Interface |
-|:---:|:---:|
-| ![PDF Upload](media/docuchat-upload.png) | ![Chat Interface](media/docuchat-chat.png) |
+### 1. PDF Upload
+![PDF Upload](media/docuchat-upload.png) 
+
+### 2. Indexing
+![Indexing](media/indexing.png) 
+
+### 3. Chat Interface 
+![Chat Interface](media/docuchat-chat.png) 
 
 </div>
 
