@@ -24,7 +24,7 @@ Built with Streamlit, Google Gemini, and ChromaDB.
   
 | PDF Upload | Chat Interface |
 |:---:|:---:|
-| ![PDF Upload](screenshots/docuchat-upload.png) | ![Chat Interface](screenshots/docuchat-chat.png) |
+| ![PDF Upload](media/docuchat-upload.png) | ![Chat Interface](media/docuchat-chat.png) |
 
 </div>
 
